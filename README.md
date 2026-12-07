@@ -73,7 +73,7 @@ code, pragmatic trade-offs, and growing the teams I work with.
 ## 🛠️ Tech Stack
 
 <!--TECH_STACK_START-->
-> Auto-generated from **80 repositories** (public + private) - last scan: `2026-11-30` UTC.
+> Auto-generated from **81 repositories** (public + private) - last scan: `2026-12-07` UTC.
 
 **Languages**
 
@@ -83,8 +83,8 @@ code, pragmatic trade-offs, and growing the teams I work with.
 ![HTML 13%](https://img.shields.io/badge/HTML%2013%25-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![JavaScript 13%](https://img.shields.io/badge/JavaScript%2013%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript 11%](https://img.shields.io/badge/TypeScript%2011%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP 7%](https://img.shields.io/badge/PHP%207%25-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Java 7%](https://img.shields.io/badge/Java%207%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![PHP 6%](https://img.shields.io/badge/PHP%206%25-777BB4?style=flat-square&logo=php&logoColor=white)
 ![CSS 5%](https://img.shields.io/badge/CSS%205%25-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![C# 3%](https://img.shields.io/badge/C%23%203%25-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![SCSS 3%](https://img.shields.io/badge/SCSS%203%25-CC6699?style=flat-square&logo=sass&logoColor=white)
