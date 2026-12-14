@@ -73,25 +73,26 @@ code, pragmatic trade-offs, and growing the teams I work with.
 ## 🛠️ Tech Stack
 
 <!--TECH_STACK_START-->
-> Auto-generated from **81 repositories** (public + private) - last scan: `2026-12-07` UTC.
+> Auto-generated from **82 repositories** (public + private) - last scan: `2026-12-14` UTC.
 
 **Languages**
 
 <div align="center">
 
-![Python 26%](https://img.shields.io/badge/Python%2026%25-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML 13%](https://img.shields.io/badge/HTML%2013%25-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript 13%](https://img.shields.io/badge/JavaScript%2013%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript 11%](https://img.shields.io/badge/TypeScript%2011%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java 7%](https://img.shields.io/badge/Java%207%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP 6%](https://img.shields.io/badge/PHP%206%25-777BB4?style=flat-square&logo=php&logoColor=white)
-![CSS 5%](https://img.shields.io/badge/CSS%205%25-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python 22%](https://img.shields.io/badge/Python%2022%25-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript 15%](https://img.shields.io/badge/TypeScript%2015%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java 15%](https://img.shields.io/badge/Java%2015%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript 11%](https://img.shields.io/badge/JavaScript%2011%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML 11%](https://img.shields.io/badge/HTML%2011%25-E34F26?style=flat-square&logo=html5&logoColor=white)
+![PHP 5%](https://img.shields.io/badge/PHP%205%25-777BB4?style=flat-square&logo=php&logoColor=white)
+![CSS 4%](https://img.shields.io/badge/CSS%204%25-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![C# 3%](https://img.shields.io/badge/C%23%203%25-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![SCSS 3%](https://img.shields.io/badge/SCSS%203%25-CC6699?style=flat-square&logo=sass&logoColor=white)
-![Vue 3%](https://img.shields.io/badge/Vue%203%25-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![SCSS 2%](https://img.shields.io/badge/SCSS%202%25-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Vue 2%](https://img.shields.io/badge/Vue%202%25-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![PLpgSQL 2%](https://img.shields.io/badge/PLpgSQL%202%25-555555?style=flat-square&logo=code&logoColor=white)
 ![Go 2%](https://img.shields.io/badge/Go%202%25-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Jinja 2%](https://img.shields.io/badge/Jinja%202%25-555555?style=flat-square&logo=code&logoColor=white)
-![Shell 2%](https://img.shields.io/badge/Shell%202%25-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Shell 1%](https://img.shields.io/badge/Shell%201%25-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![EJS 1%](https://img.shields.io/badge/EJS%201%25-555555?style=flat-square&logo=code&logoColor=white)
 ![TeX 1%](https://img.shields.io/badge/TeX%201%25-555555?style=flat-square&logo=code&logoColor=white)
 
@@ -105,12 +106,12 @@ code, pragmatic trade-offs, and growing the teams I work with.
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=white)
 
@@ -124,13 +125,13 @@ code, pragmatic trade-offs, and growing the teams I work with.
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Passport](https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=passport&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=gin&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
 
 </div>
@@ -143,9 +144,9 @@ code, pragmatic trade-offs, and growing the teams I work with.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
 
 </div>
@@ -167,8 +168,8 @@ code, pragmatic trade-offs, and growing the teams I work with.
 <div align="center">
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 
