@@ -73,7 +73,7 @@ code, pragmatic trade-offs, and growing the teams I work with.
 ## 🛠️ Tech Stack
 
 <!--TECH_STACK_START-->
-> Auto-generated from **82 repositories** (public + private) - last scan: `2026-12-14` UTC.
+> Auto-generated from **82 repositories** (public + private) - last scan: `2026-12-21` UTC.
 
 **Languages**
 
@@ -81,7 +81,7 @@ code, pragmatic trade-offs, and growing the teams I work with.
 
 ![Python 22%](https://img.shields.io/badge/Python%2022%25-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript 15%](https://img.shields.io/badge/TypeScript%2015%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java 15%](https://img.shields.io/badge/Java%2015%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Java 14%](https://img.shields.io/badge/Java%2014%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript 11%](https://img.shields.io/badge/JavaScript%2011%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML 11%](https://img.shields.io/badge/HTML%2011%25-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![PHP 5%](https://img.shields.io/badge/PHP%205%25-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -127,11 +127,11 @@ code, pragmatic trade-offs, and growing the teams I work with.
 ![Passport](https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=passport&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=gin&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
 
 </div>
